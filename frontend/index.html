@@ -184,7 +184,7 @@ render();
 /* ===== BriefReady: connect the frontend to the backend API =====
    The screens above are unchanged. This block replaces localStorage with the API:
    data is loaded from /api/sync, and every action calls the backend, then reloads. */
-const PROD_API = 'https://PASTE-YOUR-RENDER-URL-HERE.onrender.com/api';   // <- after deploying the backend, paste its URL here
+const PROD_API = 'https://brief-ready-6li7.onrender.com/api';   // <- after deploying the backend, paste its URL here
 const API = window.BRIEFREADY_API || ((location.protocol === 'file:' || location.hostname === 'localhost') ? 'http://localhost:3000/api' : PROD_API);
 const TK = 'briefready_token';
 let TOKEN = localStorage.getItem(TK);
